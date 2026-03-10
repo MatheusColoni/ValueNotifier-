@@ -1,16 +1,9 @@
 # activity_modulo11
 
-A new Flutter project.
+A - Um Switch
+B - Um FloatingActionButton
+C - Um setState
+D - Um ValueNotifier
+E - Um Widget do seu gosto, que será atualizado com setState (C) (pode ser um label, um botão, um item de uma lista etc)
+F - Uma cópia do Widget (E), que será atualizado com ValueNotifier (D)
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
